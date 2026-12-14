@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinay P Patel: Designer, Maker, Technologist, Educator</title>
+<meta name="description" content="Vinay P Patel: designer, maker, technologist and educator. Design and Technology leadership, curriculum and school development.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE calm, assured, professional; a personal studio front door
+   IDEA a studio nameplate and a locked client drawer
+   PICTURE portrait in a ring of four drafting marks: design, make, technology, education
+   COLOUR white paper, ink #14161a, deep teal #0b5d63; night #0d1416
+   TYPE Libre Caslon Text for name, Inter for text
+   LAYOUT laptop: name and roles left, portrait right, client access band below; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--soft:light-dark(#55606a,#a9b6bb);--teal:light-dark(#0b5d63,#5fb3b9);--line:light-dark(#dfe4e6,#233237);--card:light-dark(#f3f7f7,#13201f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.band{padding:clamp(32px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:center}
+h1{font-size:clamp(44px,7vw,84px)}
+.roles{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 26px;font-size:clamp(18px,2vw,22px);color:var(--teal);font-weight:500}
+.hero p{color:var(--soft);max-width:56ch;margin:0 0 12px}
+.port{position:relative;justify-self:center;width:min(360px,80vw);aspect-ratio:1}
+.port img{position:absolute;inset:12%;width:76%;height:76%;border-radius:50%;object-fit:cover}
+.port svg{position:absolute;inset:0;width:100%;height:100%}
+.port svg text{font:600 13px Inter,sans-serif;fill:var(--teal);letter-spacing:.02em}
+.what{background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:24px}
+.grid div{border-top:2px solid var(--teal);padding-top:14px}
+.grid h3{margin:0 0 6px;font:600 18px Inter,sans-serif}
+.grid p{margin:0;font-size:15px;color:var(--soft)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.access .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.access p{color:var(--soft);max-width:52ch}
+form{display:flex;gap:10px;flex-wrap:wrap}
+label{width:100%;font-size:14px;font-weight:600}
+input{flex:1 1 220px;font:16px Inter,sans-serif;padding:12px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;min-height:46px}
+input:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+button{font:600 16px Inter,sans-serif;padding:12px 22px;border:0;border-radius:6px;background:var(--teal);color:#fff;min-height:46px;cursor:pointer}
+:root[data-theme=dark] button{color:#0d1416}
+.msg{width:100%;font-size:14px;color:var(--soft);margin:4px 0 0;min-height:1.4em}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+@media(max-width:760px){.hero .wrap,.access .wrap{grid-template-columns:1fr}.port{order:-1;width:min(240px,70vw)}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<style>
+.topnav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.topnav b{font-family:"Libre Caslon Text",Georgia,serif;font-size:18px}
+.topnav nav{display:flex;gap:4px;flex-wrap:wrap}
+.topnav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:6px;min-height:44px;display:inline-flex;align-items:center}
+.topnav a[aria-current=page]{background:var(--card);color:var(--teal)}
+.topnav a:focus-visible{outline:2px solid var(--teal)}
+[data-view][hidden]{display:none!important}
+</style>
+<div class="topnav"><b>Vinay P Patel</b><nav aria-label="Main"><a href="#home" data-go="home">Home</a><a href="#portfolio" data-go="portfolio">Portfolio</a><a href="#philosophy" data-go="philosophy">Philosophy</a><a href="#pedagogy" data-go="pedagogy">Pedagogy</a><a href="#access" data-go="access">Client access</a></nav></div>
+<main data-view="home">
+<header class="band hero"><div class="wrap">
+ <div>
+  <h1>Vinay P Patel</h1>
+  <div class="roles"><span>Designer</span><span>Maker</span><span>Technologist</span><span>Educator</span></div>
+  <p>Eighteen years of teaching and leadership in schools in the United Kingdom and Singapore: founding and rebuilding Design and Technology departments, leading change, and helping young people design, engineer and make with rigour, curiosity and confidence.</p>
+  <p>Minds are like parachutes: they only function when they are open. Once opened, learning can be facilitated in many ways.</p>
+ </div>
+ <div class="port" aria-hidden="false">
+  <svg viewBox="0 0 360 360" aria-hidden="true">
+   <circle cx="180" cy="180" r="168" fill="none" stroke="currentColor" stroke-opacity=".18"/>
+   <circle cx="180" cy="180" r="150" fill="none" stroke="var(--teal)" stroke-width="2" stroke-dasharray="2 8"/>
+   <g stroke="var(--teal)" stroke-width="2"><line x1="180" y1="4" x2="180" y2="28"/><line x1="180" y1="332" x2="180" y2="356"/><line x1="4" y1="180" x2="28" y2="180"/><line x1="332" y1="180" x2="356" y2="180"/></g>
+  </svg>
+  <img src="data:image/webp;base64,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" alt="Portrait of Vinay P Patel" width="274" height="274">
+ </div>
+</div></header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px}
+.about p{color:var(--soft);max-width:60ch}
+.skills{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
+.pillars{display:grid;gap:16px;align-content:start}
+.pillars div{border-left:3px solid var(--teal);padding:4px 0 4px 16px}
+.pillars h3{margin:0 0 4px;font:600 18px Inter,sans-serif}
+.pillars p{margin:0;font-size:15px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+ <div>
+  <h2>About me</h2>
+  <p style="margin-top:16px">I am a Design and Technology teacher and school leader with eighteen years of experience in the United Kingdom and Singapore. I was part of the leadership team that founded a school, and I have rebuilt departments from scratch, led faculties through relocation and inspection, and served in school governance.</p>
+  <p>I believe the best design education happens where schools and industry meet, and I work to keep that connection alive in my own practice.</p>
+ </div>
+ <div class="pillars">
+  <div><h3>Pro bono support for schools</h3><p>I give my time free of charge to schools that are finding Design and Technology difficult, helping them rebuild curriculum, workshops, safety systems and confidence.</p></div>
+  <div><h3>Consultancy</h3><p>I offer consultation on Design and Technology curriculum, department leadership, new facilities, inspection readiness and school growth.</p></div>
+  <div><h3>Staying at the forefront</h3><p>Every two years I complete an apprenticeship-style work placement in industry, so that what I teach reflects how designers and makers really work. Placements have included Design Works Windsor and a touring theatre company.</p></div>
+ </div>
+ <div style="grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px">
+  <h3 style="margin:0 0 12px;font:600 18px Inter,sans-serif">Professional skills</h3>
+  <ul class="skills" id="skills"></ul>
+ </div>
+</div></section>
+
+<section class="band what"><div class="wrap">
+ <h2>What I do</h2>
+ <div class="grid">
+  <div><h3>Design</h3><p>Curriculum design from the early years to A Level, built around open briefs and iterative making.</p></div>
+  <div><h3>Make</h3><p>Studios, workshops and maker spaces that are safe, inspiring and well run.</p></div>
+  <div><h3>Technology</h3><p>Robotics, coding, CAD and digital fabrication; Autodesk and Fusion 360 trainer.</p></div>
+  <div><h3>Educate and lead</h3><p>Department leadership, change management, governance and teacher development.</p></div>
+ </div>
+</div></section>
+
+</main>
+
+<main data-view="access" hidden>
+<section class="band access" id="access-sec"><div class="wrap">
+ <div>
+  <h2>Client access</h2>
+  <p>Proposals are prepared individually and shared in confidence. If you have been given an access code and password, enter the code here to open your proposal.</p>
+ </div>
+ <form id="go" autocomplete="off">
+  <label for="code">Access code</label>
+  <input id="code" name="code" placeholder="For example, ABC" autocapitalize="characters" spellcheck="false">
+  <button type="submit">Continue</button>
+  <p class="msg" id="msg" aria-live="polite"></p>
+ </form>
+</div></section>
+
+</main>
+<main data-view="philosophy" hidden>
+<style>
+.ph1{background:#0b3d42;color:#fff}
+.ph1 h1{font-size:clamp(34px,5vw,60px);max-width:18ch;color:#fff}
+.ph1 .sub{font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(20px,2.4vw,28px);color:#bfe3e5;margin:18px 0 0;max-width:34ch}
+.tr2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.tr2 div{border-top:2px solid var(--teal);padding-top:12px}
+.tr2 b{display:block;font-size:16px}
+.tr2 span{font-size:15px;color:var(--soft)}
+.es{max-width:68ch;margin-top:8px}
+.es p{font-size:18px;line-height:1.7;color:var(--ink);margin:0 0 18px}
+.es p:first-child::first-letter{font-family:"Libre Caslon Text",Georgia,serif;font-size:3.2em;float:left;line-height:.9;margin:6px 8px 0 0;color:var(--teal)}
+.chute2{width:100%;max-width:320px;justify-self:center}
+@media(max-width:760px){.ph1 .wrap{grid-template-columns:1fr!important}.chute2{max-width:200px;order:-1}}
+.close{font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(22px,2.6vw,30px);color:var(--teal);border-left:3px solid var(--teal);padding-left:18px;margin-top:28px;max-width:30ch}
+@media(max-width:860px){.tr2{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.tr2{grid-template-columns:1fr}}
+</style>
+<section class="band ph1"><div class="wrap" style="display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center">
+ <div><h1>Minds are like parachutes: they only function when they are open</h1>
+ <p class="sub">Once opened, learning can be facilitated in many ways.</p></div>
+ <svg class="chute2" viewBox="20 40 260 225" role="img" aria-label="An open parachute">
+   <defs><linearGradient id="cg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e1ec"/></linearGradient></defs>
+   <path d="M30 120 Q150 -10 270 120 Z" fill="url(#cg)"/>
+   <path d="M30 120 Q54 60 78 120 Z" fill="#AE3331"/><path d="M126 120 Q150 40 174 120 Z" fill="#AE3331"/><path d="M222 120 Q246 60 270 120 Z" fill="#AE3331"/>
+   <path d="M30 120 Q54 132 78 120 Q102 132 126 120 Q150 132 174 120 Q198 132 222 120 Q246 132 270 120" fill="none" stroke="#ffffff" stroke-width="3"/>
+   <g stroke="#d5dbe8" stroke-width="1.5"><line x1="30" y1="122" x2="150" y2="235"/><line x1="78" y1="124" x2="150" y2="235"/><line x1="126" y1="124" x2="150" y2="235"/><line x1="174" y1="124" x2="150" y2="235"/><line x1="222" y1="124" x2="150" y2="235"/><line x1="270" y1="122" x2="150" y2="235"/></g>
+   <rect x="134" y="232" width="32" height="26" rx="4" fill="#AE3331"/><rect x="134" y="232" width="32" height="8" rx="3" fill="#ffffff" opacity=".35"/>
+  </svg>
+</div></section>
+<section class="band"><div class="wrap">
+ <h2>Education for a world that keeps changing</h2>
+ <div class="tr2"><div><b>Artificial intelligence</b><span>Generative tools that design, write and code alongside us.</span></div><div><b>Robotics and automation</b><span>Machines leaving the factory for homes, hospitals and cities.</span></div><div><b>Making for everyone</b><span>3D printing, laser cutting and fabrication within every pupil's reach.</span></div><div><b>A sustainable future</b><span>Clean energy, new materials and design that wastes nothing.</span></div></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="es"><p>The young people in our classrooms will grow up alongside artificial intelligence that writes, designs and reasons; robots and automation moving out of factories and into homes, hospitals and cities; digital fabrication that lets anyone make almost anything; and an urgent turn towards clean energy, sustainable materials and circular design. Technology will change faster than any curriculum can be rewritten.</p>
+<p>My view is that this makes design education more important, not less. When machines can generate a thousand answers in a second, the rarest and most valuable skills become deeply human ones: asking the right question, judging what is truly good, and caring about who it is for.</p>
+<p>And yet, if I am honest, what young people need has not really shifted. They need to be agile, positive and open: ready to learn, unlearn and learn again, and to meet change with curiosity rather than fear, in the spirit of peaceful progress.</p>
+<p>They need one another. The most powerful learning still happens between people, in conversation, collaboration and the shared satisfaction of making something together, and no technology replaces that. They need care for the whole person: mental, physical, social and emotional health and wellbeing are not additions to an education; they are its foundations.</p>
+<p>They need a genuine joy for life, and the chance to grow through service and leadership, discovering that their ideas and their hands can make a real difference to someone else.</p>
+<p>Above all, I want every young person I teach to choose to thrive rather than simply survive, in a world where things will always continue to happen; to leave a positive mark on that world; and to keep becoming the very best version of themselves, for themselves, for others and for the environment.</p>
+</div>
+ <p class="close">Technology will keep changing. The purpose of education does not.</p>
+</div></section>
+</main>
+<main data-view="pedagogy" hidden>
+<style>
+.pg h1{font-size:clamp(36px,5vw,56px)}
+.pg .intro{color:var(--soft);max-width:62ch;margin:14px 0 0}
+.thread{background:var(--card)}
+.tw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.tw p{color:var(--soft);max-width:60ch}
+.tfig{position:relative;min-height:220px}
+.tfig svg{position:absolute;inset:0;width:100%;height:100%}
+.tfig svg text{font:600 13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.cb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.cb div{border-top:2px solid var(--teal);padding-top:14px}
+.cb h3,.lp h3{margin:0 0 6px;font:600 18px Inter,sans-serif}
+.cb p{margin:0;font-size:15px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:5px 12px;font-size:14px}
+.bar{display:flex;margin:28px 0 8px;border-radius:6px;overflow:hidden;min-height:64px}
+.bar div{display:flex;flex-direction:column;justify-content:center;padding:8px 12px;color:#fff;font-weight:600;font-size:15px;line-height:1.2}
+.bar small{font-weight:400;font-size:13px;opacity:.9}
+.lp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:20px}
+.lp div{padding-top:12px;border-top:4px solid var(--c)}
+.lp p{margin:0 0 8px;font-size:15px;color:var(--soft)}
+.lp ul{margin:0;padding-left:18px;font-size:15px}
+.note{font-size:13px;color:var(--soft)}
+@media(max-width:860px){.tw{grid-template-columns:1fr}.cb{grid-template-columns:1fr}.lp{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.lp{grid-template-columns:1fr}.bar div{padding:6px;font-size:13px}.bar small{display:none}}
+</style>
+<section class="band pg"><div class="wrap">
+ <h1>Pedagogy</h1>
+ <p class="intro">The frameworks behind my teaching: a golden thread of creativity and ideation, concept-based teaching and learning, and a four-part lesson structure that makes every lesson purposeful.</p>
+</div></section>
+
+<section class="band thread"><div class="wrap tw">
+ <div>
+  <h2>The golden thread</h2>
+  <p style="margin-top:14px">A golden thread of creativity and ideation runs through an enquiry-based curriculum, connecting every unit, every year group and, where possible, other subjects. Whatever the topic, pupils return to the same cycle: question, ideate, make, test and refine.</p>
+  <p>Because the thread is constant, pupils grow more confident and independent each time they meet it, and what they learn in one unit carries into the next. It is also the focus of my Level 7 MSc research into how a creative, enquiry-based curriculum supports learning, performance and wellbeing.</p>
+ </div>
+ <div class="tfig" id="tfig" role="img" aria-label="A golden thread running through units from the early years to examination courses"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Concept-based teaching and learning</h2>
+ <p class="intro">Facts and skills matter, but understanding lasts when it is organised around big ideas that transfer from one context to another.</p>
+ <div class="cb">
+  <div><h3>Facts and skills</h3><p>Pupils learn the knowledge and techniques each project needs: materials, processes, tools, coding and drawing.</p></div>
+  <div><h3>Concepts</h3><p>Each unit is framed by key concepts, so pupils see that a bridge, a toy and an app answer the same deeper questions.</p></div>
+  <div><h3>Transfer</h3><p>Pupils write and test their own conceptual understandings, then apply them to new problems, other subjects and the world around them.</p></div>
+ </div>
+ <div class="chips" aria-label="Example key concepts"><span>Function</span><span>Form</span><span>User</span><span>Systems</span><span>Sustainability</span><span>Innovation</span><span>Communication</span><span>Ethics</span></div>
+ <p class="note" style="margin-top:10px">Example: "Designers balance form and function to meet the needs of a specific user" connects a Year 4 textiles pouch with a Year 10 product design project.</p>
+</div></section>
+
+<section class="band" style="background:var(--card)"><div class="wrap">
+ <h2>The four-part lesson</h2>
+ <p class="intro">Every lesson follows four phases, so pupils know what to expect and time is spent where learning happens. Timings flex with the lesson; this is a typical 60-minute practical lesson.</p>
+ <div class="bar" aria-hidden="true">
+  <div style="flex:5;background:#3f7f84">Do Now<small>5 min</small></div>
+  <div style="flex:10;background:#0b5d63">Activation<small>10 min</small></div>
+  <div style="flex:35;background:#14161a">Demonstration<small>35 min</small></div>
+  <div style="flex:10;background:#6b7a80">Consolidation<small>10 min</small></div>
+ </div>
+ <div class="lp">
+  <div style="--c:#3f7f84"><h3>Do Now</h3><p>A short task waiting on arrival, so learning starts at once.</p><ul><li>Retrieval questions from previous lessons</li><li>Calm, routine start</li><li>Quick check of prior knowledge</li></ul></div>
+  <div style="--c:#0b5d63"><h3>Activation</h3><p>Pupils connect to the big question and the concept behind the lesson.</p><ul><li>A hook: an object, problem or user need</li><li>Shared success criteria</li><li>Link to the golden thread</li></ul></div>
+  <div style="--c:#14161a"><h3>Demonstration</h3><p>I model the technique, then pupils show what they can do.</p><ul><li>Live modelling and worked examples</li><li>Guided then independent making</li><li>Feedback while pupils work</li></ul></div>
+  <div style="--c:#6b7a80"><h3>Consolidation</h3><p>Pupils review progress and secure what they have learned.</p><ul><li>Exit questions or peer review</li><li>Reflection against success criteria</li><li>Next steps, linked back to the concept</li></ul></div>
+ </div>
+</div></section>
+</main>
+<main data-view="portfolio" hidden>
+<style>
+.pf h1{font-size:clamp(36px,5vw,56px)}
+.pf .intro{color:var(--soft);max-width:60ch;margin:14px 0 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 24px}
+.filters button{background:transparent;color:var(--teal);border:1px solid var(--teal);border-radius:999px;padding:8px 16px;font:500 15px Inter,sans-serif;min-height:44px}
+.filters button[aria-pressed=true]{background:var(--teal);color:#fff}
+:root[data-theme=dark] .filters button[aria-pressed=true]{color:#0d1416}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.card .art{height:130px;background:var(--card);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.card .art svg{width:64px;height:64px}
+.card .body{padding:18px}
+.card .meta{font-size:13px;color:var(--teal);font-weight:600}
+.card h3{margin:4px 0 6px;font:600 18px Inter,sans-serif}
+.card p{margin:0;font-size:15px;color:var(--soft)}
+.count{font-size:14px;color:var(--soft);margin:0 0 12px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="band pf"><div class="wrap">
+ <h1>Portfolio</h1>
+ <p class="intro">A selection of projects, programmes and leadership work from eighteen years in schools and industry. Choose a theme to filter.</p>
+ <div class="filters" id="filters" role="group" aria-label="Filter by theme"></div>
+ <p class="count" id="count" aria-live="polite"></p>
+ <div class="cards" id="cards"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>&copy; 2026 Vinay P Patel. All rights reserved.</span><span>Content on this site, including all proposals, is the original work of Vinay P Patel and may not be reproduced without permission.</span></div></footer>
+
+<script>
+{
+const SKILLS=["Service leadership","Managing people","Coaching","Ethical leadership","Strategic and long-term planning","Change management","School governance","Budget and resource management","Project management","Crisis leadership","Building teams from scratch","Developing teachers and trainees","Performance management","Curriculum design and quality assurance","Inspection readiness","Safeguarding leadership","Pastoral leadership","Stakeholder and parent engagement","Partnerships and funding bids","Cross-curricular faculty leadership","Digital strategy"];
+const tf=document.getElementById('tfig');
+const drawT=()=>{const W=tf.clientWidth,H=tf.clientHeight;const st=["Early years","Junior","Years 7 to 9","IGCSE","A Level"];const n=st.length,pad=40,step=(W-2*pad)/(n-1),mid=H/2;
+let d=`M${pad} ${mid}`;for(let i=1;i<n;i++){const x=pad+i*step;d+=` Q${x-step/2} ${i%2?mid-70:mid+70} ${x} ${mid}`}
+const lab=W<520?["EY","Jr","7-9","IGCSE","A Lvl"]:st;
+tf.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><path d="${d}" fill="none" stroke="#c9a227" stroke-width="5" stroke-linecap="round"/>${st.map((s,i)=>{const x=pad+i*step;return `<circle cx="${x}" cy="${mid}" r="16" fill="var(--teal)"/><circle cx="${x}" cy="${mid}" r="6" fill="#fff"/><text x="${x}" y="${i%2?mid+44:mid-30}" text-anchor="middle">${lab[i]}</text>`}).join('')}</svg>`};
+const roT=new ResizeObserver(drawT);roT.observe(tf);
+const ICON={
+Design:'<svg viewBox="0 0 64 64"><path d="M10 54 L46 18 L54 26 L18 62 Z" fill="var(--teal)"/><path d="M46 18 L52 12 L60 20 L54 26" fill="currentColor" opacity=".35"/></svg>',
+Make:'<svg viewBox="0 0 64 64"><rect x="8" y="34" width="20" height="20" fill="var(--teal)"/><rect x="30" y="34" width="20" height="20" fill="currentColor" opacity=".35"/><rect x="19" y="12" width="20" height="20" fill="var(--teal)" opacity=".7"/></svg>',
+Technology:'<svg viewBox="0 0 64 64"><rect x="10" y="14" width="44" height="32" rx="4" fill="var(--teal)"/><path d="M20 32h8v-8h8v16h8" fill="none" stroke="#fff" stroke-width="3"/><rect x="24" y="50" width="16" height="4" fill="currentColor" opacity=".35"/></svg>',
+Leadership:'<svg viewBox="0 0 64 64"><circle cx="32" cy="18" r="8" fill="var(--teal)"/><circle cx="14" cy="34" r="6" fill="currentColor" opacity=".35"/><circle cx="50" cy="34" r="6" fill="currentColor" opacity=".35"/><path d="M18 58c0-10 6-16 14-16s14 6 14 16z" fill="var(--teal)"/></svg>',
+Enterprise:'<svg viewBox="0 0 64 64"><path d="M10 50 L26 34 L36 42 L54 20" fill="none" stroke="var(--teal)" stroke-width="5"/><path d="M44 20h10v10" fill="none" stroke="var(--teal)" stroke-width="5"/><rect x="8" y="54" width="48" height="3" fill="currentColor" opacity=".35"/></svg>',
+Industry:'<svg viewBox="0 0 64 64"><path d="M8 56V30l14 8V30l14 8V22h20v34z" fill="var(--teal)"/><rect x="40" y="10" width="8" height="12" fill="currentColor" opacity=".35"/></svg>'};
+const PORTFOLIO=[
+ {t:"Plastic Fantastic",c:["Make","Design"],y:"2025 to now",d:"A sustainability initiative I lead, turning waste plastic into new products and teaching students and staff about responsible design."},
+ {t:"Teaching robotics",c:["Technology"],y:"2025 to now",d:"Teaching project-based robotics in Grade 7, from building and wiring to coding and testing, and writing cover resources for colleagues. The unit is the work of my school's Design team."},
+ {t:"Textiles prototyping",c:["Design","Make"],y:"Grade 6",d:"Teaching and assessing a felt monster project through iterative portfolio feedback in warm, accessible language. The unit and rubric are the work of my school's Design team."},
+ {t:"Making in the innovation hub",c:["Make","Technology"],y:"Ongoing",d:"Personal tinkering and prototyping in my school's innovation centre, testing ideas before they reach the classroom."},
+ {t:"Featured in The Economist",c:["Technology"],y:"2014",d:"Profiled as one of the first teachers in England to teach the reformed computing curriculum, having learned Python and Java over a summer.",u:"https://avanti.org.uk/blog/2014/09/26/economist-speaks-vinay-patel/",ul:"Read the article"},
+ {t:"Pelican Ventures",c:["Enterprise"],y:"2026",d:"An innovation and enterprise programme I designed, taking students from spotting a real need to a student-run venture studio and external competitions."},
+ {t:"Quick ClikÉ",c:["Technology","Design"],y:"2026",d:"My own 3D clicker website, designed and built as a personal project."},
+ {t:"Founding a school and Sixth Form",c:["Leadership"],y:"2012 to 2016",d:"Member of the senior leadership team that founded the UK's largest free school, opened its Sixth Form and moved the school four times as it grew."},
+ {t:"Building a faculty from scratch",c:["Leadership"],y:"2018 to 2021",d:"Rebuilt a Design and Technology faculty: team, curriculum and teacher training. Nine trainees now all hold management roles."},
+ {t:"Leading through relocation",c:["Leadership"],y:"2017 to 2018",d:"Designed and project-managed three department moves between temporary and permanent sites, on a tight budget and with no loss of teaching."},
+ {t:"A £20 million facility",c:["Leadership","Make"],y:"2017 to 2018",d:"Helped build the team that moved into a new, dedicated Design and Technology facility at a leading independent school."},
+ {t:"100% grades 7 to 9 at GCSE",c:["Leadership"],y:"2025 to 2026",d:"Every student in my GCSE Design and Technology class achieved grades 7 to 9."},
+ {t:"National curriculum reform",c:["Leadership","Design"],y:"QCA panel",d:"Served on the national panel for the reform of GCSE Design and Technology."},
+ {t:"Extended Essay supervision",c:["Design"],y:"2026",d:"Supervising an IB Diploma Extended Essay on biophilic architectural design in high-density tropical cities."},
+ {t:"CAD training",c:["Technology"],y:"Ongoing",d:"Autodesk and Fusion 360 trainer, supporting students and colleagues with 3D design and digital fabrication."},
+ {t:"Industry placements",c:["Industry"],y:"Every two years",d:"Apprenticeship-style placements to stay at the forefront of practice, including Design Works Windsor and a touring theatre company."}
+];
+const CATS=["All","Design","Make","Technology","Leadership","Enterprise","Industry"];
+let cur="All";
+const fl=document.getElementById('filters'),cd=document.getElementById('cards'),ct=document.getElementById('count');
+function renderP(){
+ fl.innerHTML=CATS.map(k=>`<button type="button" aria-pressed="${k===cur}" data-k="${k}">${k}</button>`).join('');
+ const list=PORTFOLIO.filter(p=>cur==="All"||p.c.includes(cur));
+ ct.textContent=`Showing ${list.length} of ${PORTFOLIO.length} projects`;
+ cd.innerHTML=list.map(p=>`<article class="card"><div class="art">${ICON[p.c[0]]}</div><div class="body"><span class="meta">${p.c.join(' · ')} | ${p.y}</span><h3>${p.t}</h3><p>${p.d}</p>${p.u?`<p style="margin-top:10px"><a href="${p.u}" target="_blank" rel="noopener" style="color:var(--teal);font-weight:600">${p.ul}</a></p>`:''}</div></article>`).join('');
+}
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;renderP()});
+renderP();
+function show(){const v=(location.hash||'#home').slice(1);const ok=['home','portfolio','philosophy','pedagogy','access'].includes(v)?v:'home';document.querySelectorAll('[data-view]').forEach(m=>m.hidden=m.dataset.view!==ok);document.querySelectorAll('[data-go]').forEach(a=>{if(a.dataset.go===ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(ok!=='home'||location.hash)window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show();
+document.getElementById('skills').innerHTML=SKILLS.map(k=>`<li>${k}</li>`).join('');
+const f=document.getElementById('go'),c=document.getElementById('code'),m=document.getElementById('msg');
+f.addEventListener('submit',e=>{e.preventDefault();const v=c.value.trim().toLowerCase().replace(/[^a-z0-9-]/g,'');if(!v){m.textContent='Please enter your access code.';return}m.textContent='Opening…';location.href='./'+v+'/'});
+}
+</script>
+</body>
+</html>
